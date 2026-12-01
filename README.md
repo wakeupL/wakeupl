@@ -59,6 +59,8 @@
 **Pagos y marketing**
 <p>
   <img src="https://img.shields.io/badge/Webpay_Transbank-D6006F?style=for-the-badge" alt="Webpay Transbank" />
+  <img src="https://img.shields.io/badge/Mercado_Pago-00B1EA?style=for-the-badge&logo=mercadopago&logoColor=white" alt="Mercado Pago" />
+  <img src="https://img.shields.io/badge/Flow.cl-1F3A93?style=for-the-badge" alt="Flow.cl" />
   <img src="https://img.shields.io/badge/Google_Ads-4285F4?style=for-the-badge&logo=googleads&logoColor=white" alt="Google Ads" />
   <img src="https://img.shields.io/badge/Google_Analytics-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="Google Analytics" />
 </p>
